@@ -77,7 +77,7 @@ def load_model_bundle(model_path: str, vec_path: str = None):
 
 # Sidebar: Model Selector & Info
 with st.sidebar:
-    st.header("⚙️ Model Configuration")
+    st.header(" Model Configuration")
     selected_label = st.selectbox(
         "Active Classification Model:",
         options=list(MODEL_REGISTRY.keys()),
@@ -93,7 +93,7 @@ with st.sidebar:
     st.markdown("**Module:** CT806-3-M-NLP")
 
 # Main Interface
-st.title("📈 Financial News Sentiment Analyzer")
+st.title("Financial News Sentiment Analyzer")
 st.markdown(
     f"Active Model: **{selected_label}** *(switch models in the left sidebar)*"
 )
