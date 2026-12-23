@@ -162,9 +162,9 @@ if st.button("Predict Sentiment", type="primary"):
             if str(prediction).lower() == "positive":
                 st.success(f"**Market Sentiment: {str(prediction).upper()}** ")
             elif str(prediction).lower() == "negative":
-                st.error(f"**Market Sentiment: {str(prediction).upper()}** 🔴")
+                st.error(f"**Market Sentiment: {str(prediction).upper()}** ")
             else:
-                st.info(f"**Market Sentiment: {str(prediction).upper()}** 🟡")
+                st.info(f"**Market Sentiment: {str(prediction).upper()}** ")
 
             if probs is not None:
                 classes = [str(c).capitalize() for c in model.classes_]
