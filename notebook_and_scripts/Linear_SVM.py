@@ -18,10 +18,11 @@ from sklearn.metrics import (
     classification_report,
     confusion_matrix,
 )
+from pathlib import Path
 
 # 1. Data Loading & Cleaning (Consistent across group)
 
-DATA_PATH = "data/data.csv"  # Kaggle: sbhatti/financial-sentiment-analysis
+DATA_PATH = Path(__file__).resolve().parent.parent / "data" / "data.csv" # Kaggle: sbhatti/financial-sentiment-analysis
 df = pd.read_csv(DATA_PATH)
 
 print(f"Raw dataset shape: {df.shape}")
