@@ -19,7 +19,7 @@ MODEL_REGISTRY = {
         "model_path": "models/svm_model.pkl",
         "vec_path": "models/svm_vectorizer.pkl",
         "cleaner": "standard",
-        "owner": "Joe (Member 2)",
+        "owner": "Joe, Tan Liang Hooi",
         "notes": "Calibrated LinearSVC with TF-IDF (1,2)-grams — Highest Test Macro F1.",
     },
     " Logistic Regression (Tuned Pipeline)": {
@@ -27,7 +27,7 @@ MODEL_REGISTRY = {
         "model_path": "models/sentiment_logistic_regression.pkl",
         "vec_path": None,
         "cleaner": "strip_only",
-        "owner": "Member 1",
+        "owner": "AUGUSTINE YEE TZU HAO ",
         "notes": "End-to-end scikit-learn Pipeline (TF-IDF + Logistic Regression, GridSearchCV tuned).",
     },
     " Multinomial Naive Bayes (Tuned)": {
@@ -35,7 +35,7 @@ MODEL_REGISTRY = {
         "model_path": "models/final_classifier.pkl",
         "vec_path": "models/final_tfidf_vectorizer.pkl",
         "cleaner": "nb_legacy",
-        "owner": "Member 3",
+        "owner": "REHAB OMER ABDALLA ABDELKAREEM",
         "notes": "MultinomialNB with alpha=0.01 & (1,2)-grams (Test Accuracy: 70.99%, Macro F1: 0.6101).",
     },
 }
