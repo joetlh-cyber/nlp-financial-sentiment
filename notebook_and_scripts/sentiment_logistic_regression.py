@@ -20,12 +20,13 @@ from sklearn.metrics import (
     confusion_matrix,
     ConfusionMatrixDisplay
 )
-
+from pathlib import Path
 import matplotlib.pyplot as plt
 
 # Step 2: Load Datasets
 # Load dataset
-df = pd.read_csv("data.csv")
+DATA_PATH = Path(__file__).resolve().parent.parent / "data" / "data.csv"
+df = pd.read_csv(DATA_PATH）
 
 # Display dataset information
 print("Dataset Information")
