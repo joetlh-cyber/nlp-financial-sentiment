@@ -160,7 +160,7 @@ if st.button("Predict Sentiment", type="primary"):
 
             st.subheader("Prediction Result")
             if str(prediction).lower() == "positive":
-                st.success(f"**Market Sentiment: {str(prediction).upper()}** 🟢")
+                st.success(f"**Market Sentiment: {str(prediction).upper()}** ")
             elif str(prediction).lower() == "negative":
                 st.error(f"**Market Sentiment: {str(prediction).upper()}** 🔴")
             else:
